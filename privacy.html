@@ -19,9 +19,9 @@
 <li><b>Profilo:</b> nickname ed emoji, visibili alle persone registrate.</li>
 <li><b>Classifica:</b> i chilometri fatti a piedi, sugli sci, a cavallo e in bici. È automatica per tutti e la vedono le persone registrate.</li>
 <li><b>Percorsi pubblici:</b> solo se scegli "Salva, visibile a tutti". Le persone registrate vedono la linea completa, compresi partenza e arrivo, con nome del percorso, nickname, attività, distanza, dislivello, durata e data. Se parti da un luogo privato, scegli "Salva solo per me".</li>
-<li><b>Posizione:</b> per mostrarti sulla mappa, guidarti e registrare il percorso, anche con il telefono in tasca. Se entri in una stanza, la vedono le persone della stanza.</li>
-<li><b>Voce:</b> per parlare con le persone della tua stanza. L'app non registra le conversazioni.</li>
-<li><b>Foto del profilo:</b> se la aggiungi, arriva solo alle persone nella tua stanza.</li>
+<li><b>Posizione:</b> per mostrarti sulla mappa, guidarti e registrare il percorso, anche con il telefono in tasca. Se entri in un gruppo, la vedono le persone del gruppo.</li>
+<li><b>Voce:</b> per parlare con le persone del tuo gruppo. L'app non registra le conversazioni.</li>
+<li><b>Foto del profilo:</b> se la aggiungi, arriva solo alle persone nel tuo gruppo.</li>
 <li><b>Voti e segnalazioni:</b> stelle, testo, nickname, versione dell'app e, in una segnalazione, la persona o il contenuto che riguarda. La tua email solo se chiedi una risposta.</li>
 </ul>
 <p>Restano sul tuo telefono: contatto di emergenza, percorsi privati, livelli, amici, persone bloccate e foto delle baite.</p>
@@ -29,8 +29,8 @@
 <p>Per funzionare, Cordata si collega a questi servizi. Come ogni collegamento a Internet, ciascuno riceve anche l'indirizzo IP del telefono.</p>
 <ul>
 <li><b>Google Firebase:</b> account, profilo, classifica e percorsi pubblici; per trovare i percorsi vicini, la zona approssimata; voti e segnalazioni quando l'invio per email non riesce.</li>
-<li><b>LiveKit Cloud:</b> quando sei in una stanza via Internet, codice della stanza, nickname, un codice casuale del telefono, voce, posizione, percorso, foto del profilo e inviti. Senza Internet la stanza usa il Bluetooth tra telefoni vicini.</li>
-<li><b>Server di Cordata su Cloudflare:</b> per gli inviti ad app chiusa e per l'accesso alla voce, un codice casuale del telefono, il nickname, l'indirizzo Apple per gli avvisi, i codici degli amici già incontrati (solo loro possono invitarti) e l'identificativo dell'account; quando inviti, anche il codice della stanza e l'attività. Non riceve posizione, percorsi, email o voce.</li>
+<li><b>LiveKit Cloud:</b> quando sei in un gruppo via Internet, codice del gruppo, nickname, un codice casuale del telefono, voce, posizione, percorso, foto del profilo e inviti. Senza Internet il gruppo usa il Bluetooth tra telefoni vicini.</li>
+<li><b>Server di Cordata su Cloudflare:</b> per gli inviti ad app chiusa e per l'accesso alla voce, un codice casuale del telefono, il nickname, l'indirizzo Apple per gli avvisi, i codici degli amici già incontrati (solo loro possono invitarti) e l'identificativo dell'account; quando inviti, anche il codice del gruppo e l'attività. Non riceve posizione, percorsi, email o voce.</li>
 <li><b>Web3Forms:</b> voti e segnalazioni, che ci recapita per email.</li>
 <li><b>Apple:</b> zona della mappa e testo cercato; gli avvisi di invito, con il nickname di chi invita; per il meteo, la posizione arrotondata a circa 1 km.</li>
 <li><b>Photon di Komoot:</b> testo cercato e posizione arrotondata a circa 10 km.</li>
